@@ -1,0 +1,46 @@
+{
+  "name": "artisans-corner-server",
+  "version": "1.0.0",
+  "description": "Backend API for the Artisan's Corner multi-vendor marketplace",
+  "main": "index.js",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js",
+    "test:release": "node scripts/releaseSmokeTest.js",
+    "test:payment": "node scripts/paymentSmokeTest.js"
+  },
+  "keywords": [
+    "mern",
+    "marketplace",
+    "ecommerce",
+    "node",
+    "express",
+    "mongodb",
+    "stripe"
+  ],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.5.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.6.0",
+    "express-validator": "^7.3.2",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.8.0",
+    "multer": "^2.0.2",
+    "stripe": "^17.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
