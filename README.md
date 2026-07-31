@@ -431,11 +431,11 @@ Deploy the backend first, set the Vercel API URL, then add the final Vercel orig
 
 ## Author
 
-**Name:** `<YOUR_NAME>`  
-**Role:** MERN Stack Developer / Frontend Engineer  
-**Email:** `<YOUR_EMAIL>`  
-**GitHub:** `<YOUR_GITHUB_PROFILE>`  
-**LinkedIn:** `<YOUR_LINKEDIN_PROFILE>`
+**Name:** `Tanveer Mujawar`  
+**Role:** MERN Stack Developer 
+**Email:** `Mujawar1862@gmail.com`  
+**GitHub:** `Tanu1862`  
+**LinkedIn:** `https://www.linkedin.com/in/tanveer-mujawar-41a97b314/`
 
 ## License
 

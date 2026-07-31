@@ -10,13 +10,7 @@ const apiBaseUrl =
   configuredApiUrl ||
   (import.meta.env.DEV
     ? 'http://localhost:5000/api'
-    : '');
-
-if (!apiBaseUrl) {
-  throw new Error(
-    'VITE_API_URL is required for a production deployment.'
-  );
-}
+    : '/api');
 
 const invalidValues = new Set([
   '',
