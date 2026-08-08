@@ -50,9 +50,8 @@ const configuredOrigins = String(process.env.CLIENT_URL || "")
 
 const allowedOrigins = new Set([
   ...configuredOrigins,
-  ...(process.env.NODE_ENV === "production"
-    ? []
-    : ["http://localhost:5173", "http://127.0.0.1:5173"]),
+  "http://localhost:5173",
+  "http://127.0.0.1:5173",
 ]);
 
 const ensureDbConnected = async (req, res, next) => {
@@ -81,11 +80,23 @@ app.use(
 app.use(
   cors({
     origin(origin, callback) {
+      // Allow requests without an Origin header
       if (!origin) {
         return callback(null, true);
       }
 
-      if (allowedOrigins.has(origin.replace(/\/$/, ""))) {
+      const normalizedOrigin = origin.replace(/\/$/, "");
+
+      // Allow configured origins
+      if (allowedOrigins.has(normalizedOrigin)) {
+        return callback(null, true);
+      }
+
+      // Allow Vercel preview deployments for this project
+      if (
+        normalizedOrigin.startsWith("https://artisans-karne-") &&
+        normalizedOrigin.endsWith(".vercel.app")
+      ) {
         return callback(null, true);
       }
 
